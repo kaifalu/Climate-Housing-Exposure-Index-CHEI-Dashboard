@@ -1,0 +1,78 @@
+{
+  "release": "Fixed Class Thresholds 3.2",
+  "source_archive": "Climate_Housing_Exposure_Index_Dashboard_Expanded_Indicators_GitHub_Pages.zip",
+  "source_sha256": "831168889e65148ad273d4a3dc6f6075a7b0bdac02b5a6519672611bd3f9b408",
+  "original_source_archive": "Climate_Housing_Exposure_Index_Dashboard_Guided_Workflow_Final.zip",
+  "original_source_sha256": "197a06a0cf5c8daef90ced9114120c830aca40c004ae9b3bcaa57dc29ff8f669",
+  "guided_html_sha256": "c9dc4beb04525ee55edb5a76d095ad95f0ab65363c08483d9d98fb7614990442",
+  "original_analytical_files_preserved": 26,
+  "indicator_families": 17,
+  "original_layer_keys_represented": 26,
+  "derived_and_support_columns": 21,
+  "default_basemap": "Embedded boundaries; no tile renderer attached and no tile-service/API-key dependency.",
+  "optional_basemap": "Explicit OpenStreetMap streets on HTTP/HTTPS only; requires internet and is disabled in local-file contexts.",
+  "new_calculation": "Fixed display-class assignment and in-memory kriging color assignment from original scalar arrays. No new projections, CHEI estimates, or changes to combined-indicator conditions.",
+  "workflow": [
+    "Location",
+    "Precipitation",
+    "Indicators",
+    "Periods & rules",
+    "Results"
+  ],
+  "qa_records": [
+    "qa/layer_classification_validation.json",
+    "qa/data_validation.json",
+    "qa/expanded_data_validation.json",
+    "qa/overlap_validation.json",
+    "qa/expanded_overlap_validation.json",
+    "qa/combined_view_validation.json",
+    "qa/dom_workflow/validation.json",
+    "qa/model_validation.json",
+    "qa/basemap_validation.json",
+    "qa/syntax_validation.json"
+  ],
+  "graphical_validation": "Not completed in this environment; see qa/README.md. DOM/state checks, serialized-model inspection, and application-callback execution with renderer stubs do not establish graphical rendering, responsive layout, live street tiles, or print pagination.",
+  "previous_release": "Expanded Indicators 3.1",
+  "advanced_html_sha256": "de3dc7b8954db9b5aad455c9ae7f375671d833d68e2e41acd5d537d444f245c3",
+  "revision_scope": "Individual-layer display classes only, plus matching legend explanations and classification validation. Existing workflow, source data, geographic selection, combined-indicator rules, and fixed-hotspot definitions are retained.",
+  "single_layer_classification": {
+    "svi": {
+      "breaks": [
+        0.2,
+        0.4,
+        0.6,
+        0.8
+      ]
+    },
+    "chei_2020_and_2050": {
+      "breaks": [
+        0.5
+      ]
+    },
+    "households_2020_and_2050": {
+      "breaks": [
+        1000,
+        1500,
+        2000,
+        2500
+      ]
+    },
+    "numeric_boundary_rule": "Interior boundaries enter the class beginning at that value; comparisons use original unrounded values.",
+    "changes": "Signed change layers explicitly separate decreases, exact zero, and increases; see docs/LAYER_CLASSIFICATION.md.",
+    "full_policy": "docs/LAYER_CLASSIFICATION.md"
+  },
+  "validation_summary": {
+    "classification_checks": 1606,
+    "dom_workflow_checks": 583,
+    "original_analytical_files_preserved": 26,
+    "graphical_browser_validation": "not_run"
+  },
+  "build_environment": {
+    "python": "3.12",
+    "bokeh": "3.8.2",
+    "geopandas": "1.1.2",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "shapely": "2.1.2"
+  }
+}
