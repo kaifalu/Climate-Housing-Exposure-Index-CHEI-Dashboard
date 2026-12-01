@@ -1,5 +1,7 @@
 # Climate-Housing Exposure Index — Fixed Class Thresholds 3.2
 
+https://kaifalu.github.io/Climate-Housing-Exposure-Index-CHEI-Dashboard/
+
 A guided explorer for Harris County, Texas. Select a place, choose precipitation conditions, and explore one layer or combine indicators in a common census-tract screen. The expanded checklist offers **17 indicator families**, covering the **26 original analytical layer keys** through supported periods and housing types.
 
 ## Open the dashboard
